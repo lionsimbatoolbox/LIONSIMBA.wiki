@@ -6,4 +6,4 @@ Besides the scientific environment, LIONSIMBA requires additional packages to pr
 
 + [CasADi](https://web.casadi.org/get/): this software provides the capabilities to support analytical computations and representations of the resulting equations. Download and install of latest version is always suggested.
 
-The next steps are described in the [installation](wiki/Installation) page.
+The next steps are described in the [installation](Installation) page.
