@@ -37,12 +37,15 @@ where <img src="https://render.githubusercontent.com/render/math?math=$\Phi_e(x,
 where <img src="https://render.githubusercontent.com/render/math?math=$\rho$"> is the material density, <img src="https://render.githubusercontent.com/render/math?math=$C_p$"> is the specific heat, <img src="https://render.githubusercontent.com/render/math?math=$\lambda$"> is the heat diffusion coefficient, and the terms <img src="https://render.githubusercontent.com/render/math?math=$Q_{\textrm{ohm}}(x,t)$">, <img src="https://render.githubusercontent.com/render/math?math=$Q_{\textrm{rev}}(x,t)$">, and <img src="https://render.githubusercontent.com/render/math?math=$Q_{\textrm{rxn}}(x,t)$"> account for ohmic, reversible, and reaction heat sources as shown in [Kumaresan et.al, 2008](https://iopscience.iop.org/article/10.1149/1.2817888).
 
 The above equations are coupled by means of the ionic flux, which is defined by the Butler-Volmer equation
+
 <img src="https://render.githubusercontent.com/render/math?math=j_{\textrm{int}}(x,t) = 2 \frac{i_{0,\textrm{int}}}{F} \sinh \left[\frac{0.5 F}{\textrm{R} T(x,t)} \eta_{\textrm{int}}\right],">
 
 where the exchange current density is given by
+
 <img src="https://render.githubusercontent.com/render/math?math=i_{0,\textrm{int}}= F k_{\textrm{eff}} \sqrt{c_e(x,t)(c_s^{\textrm{max}}-c_s^*(x,t))c_s^*(x,t)}.">
 
 The overpotential at the anode side is defined as
+
 <img src="https://render.githubusercontent.com/render/math?math=\eta_{\textrm{int}} := \Phi_s(x,t) - \Phi_e(x,t) - U_n,">
 
 while at the cathode side as
