@@ -16,3 +16,4 @@ This Wiki serves as main documentation reference for the LIONSIMBA project.
 1. [Requirements](wiki/Requirements)
 2. [Installation of LIONSIMBA](wiki/Installation)
 3. [Implemented model](wiki/P2D_model)
+4. [Getting started](wiki/getting_started)
