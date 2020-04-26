@@ -14,13 +14,16 @@ param.theta_min_pos = 0.99174;  % at 0% cell SOC
 param.theta_min_neg = 0.01429;  % at 0% cell SOC
 ```
 
-In the first released version of LIONSIMBA, such indices were not explicitly implemented and their values were assumed to be the following:
+Invoking the _Parameters_init.m_ file with these values will generate intial solid concentration of ions not consistent with the version of the code that was used to show some of the results on the related paper.
+
+For this reason, the interested user, should apply the following modifications **after calling** the _Parameters_init.m_ file.
+
 ```matlab
-% Stoichiometry Limits
-param.theta_max_pos = 0;  % at 100% cell SOC
-param.theta_max_neg = 1;  % at 100% cell SOC
-param.theta_min_pos = 1;  % at 0% cell SOC
-param.theta_min_neg = 0;  % at 0% cell SOC
+param{1}.cs_p_init=25751;
+param{1}.cs_n_init=26128;
+
+param{1}.theta_max_neg = 1;
+param{1}.theta_min_neg = 0;
 ```
 
 Moreover, from version 2.0 the _Parameters_init.m_ script accepts as input the initial SOC value (as percentage). The default value (if  not provided by the user) is set to 85.51% (which corresponds to the initial SOC of the version presented on the paper).
