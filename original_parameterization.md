@@ -27,3 +27,5 @@ param{1}.theta_min_neg = 0;
 ```
 
 Moreover, from version 2.0 the _Parameters_init.m_ script accepts as input the initial SOC value (as percentage). The default value (if  not provided by the user) is set to 85.51% (which corresponds to the initial SOC of the version presented on the paper).
+
+Acknowledgements to Dr. Alireza Qaderi for highlighting this point.
