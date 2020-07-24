@@ -10,7 +10,7 @@
 
 This Wiki serves as main documentation reference for the LIONSIMBA project.
 
-**UPDATE:** The wiki pages are undergoing countinous updates and they will be refined over time. For the time being, please refer to the guides that are present on the [front page](https://github.com/lionsimbatoolbox/LIONSIMBA "LIONSIMBA - Lithium-ION SIMulation BAttery Toolbox").
+**UPDATE:** The wiki pages are undergoing countinous updates and they will be refined over time.
 
 ## Table of contents
 1. [Minimum requirements to run LIONSIMBA](wiki/Requirements)
