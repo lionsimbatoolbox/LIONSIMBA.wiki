@@ -3,7 +3,9 @@ LIONSIMBA was developed under [Matlab](https://www.mathworks.com/) 2014b, and ha
 **!! WARNING !!**: before proceeding with the following steps, make sure to have gone through the [requirements](Requirements) page to download and collect the required packages.
 
 ## Preface
-The [Sundials](http://computation.llnl.gov/projects/sundials/download/sundials-2.6.2.tar.gz) package discussed in the [requirements](Requirements) section, requires a compilation procedure in order to provide the _mex_ files for the IDA numerical solver. The package comes along with all the required scripts to support the compilation procedure. However, a proper setup of the scientific environment (i.e., Matlab or Octave) has to be carried out to allow the succesfull compilation of the code.
+The [Sundials 2.6.2](https://computing.llnl.gov/sites/default/files/inline-files/sundials-2.6.2.tar.gz) package discussed in the [requirements](Requirements) section, involves a compilation procedure in order to provide the _mex_ files for the IDA numerical solver. The package comes along with all the required scripts to support the compilation procedure. However, a proper setup of the scientific environment (i.e., Matlab or Octave) has to be carried out to allow the succesfull compilation of the code.
+
+Thanks to [JannBorlinghaus](https://github.com/JannBorlinghaus) for pointing out the updated link to the sundials suite.
 
 ### Linux machines
 Most common distributions (e.g., Ubuntu) come already equipped with suitable C/C++ compilers and no specific efforts are required to properly compile Sundials either under Matlab or Octave.
